@@ -1,0 +1,7 @@
+# Ce projet utilise exclusivement la bibliothèque standard de Python (Python 3.8+)
+# Aucune dépendance externe (pip install) n'est requise.
+#
+# Modules standard utilisés :
+# - tkinter (interface graphique)
+# - secrets (générateur aléatoire cryptographique matériel CSPRNG)
+# - math, dataclasses, datetime, threading, typing
